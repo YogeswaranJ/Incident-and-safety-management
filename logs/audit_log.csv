@@ -1,0 +1,22 @@
+timestamp,actor_role,actor_id,action,entity_type,entity_id,status,details
+2026-12-11T14:22:01+00:00,Worker,EMP-0999,CREATE_INCIDENT,Incident,INC-10001,SUCCESS,"Type=NearMiss, Severity=FirstAid, Area=AREA-001"
+2026-12-11T14:22:01+00:00,Worker,EMP-0998,DUPLICATE_INCIDENT_FLAGGED,Incident,INC-10001,WARNING,Potential duplicate within 24h
+2026-12-11T14:22:01+00:00,Worker,EMP-0005,CREATE_INCIDENT_REJECTED,Incident,NEW,FAILED,"Invalid severity 'SuperUltraCritical'. Allowed: FirstAid, Recordable, LostTime, Fatality."
+2026-12-11T14:22:01+00:00,Safety Officer,EMP-0001,CLOSED_INCIDENT_EDIT_BLOCKED,Incident,INC-00001,DENIED,Attempted to modify closed incident
+2026-12-11T14:22:01+00:00,Worker,Worker,RBAC_BLOCKED,Tab,Admin,DENIED,Role Worker attempted to access Admin
+2026-12-11T14:22:01+00:00,Auditor,Auditor,RBAC_BLOCKED,Action,can_report_incident,DENIED,Role Auditor attempted forbidden action can_report_incident
+2026-12-11T14:23:23+00:00,Worker,EMP-0999,CREATE_INCIDENT,Incident,INC-10002,SUCCESS,"Type=NearMiss, Severity=FirstAid, Area=AREA-001"
+2026-12-11T14:23:23+00:00,Worker,EMP-0998,DUPLICATE_INCIDENT_FLAGGED,Incident,INC-10001,WARNING,Potential duplicate within 24h
+2026-12-11T14:23:23+00:00,Worker,EMP-0005,CREATE_INCIDENT_REJECTED,Incident,NEW,FAILED,"Invalid severity 'SuperUltraCritical'. Allowed: FirstAid, Recordable, LostTime, Fatality."
+2026-12-11T14:23:24+00:00,Safety Officer,EMP-0001,CLOSED_INCIDENT_EDIT_BLOCKED,Incident,INC-00001,DENIED,Attempted to modify closed incident
+2026-12-11T14:23:24+00:00,Worker,Worker,RBAC_BLOCKED,Tab,Admin,DENIED,Role Worker attempted to access Admin
+2026-12-11T14:23:24+00:00,Auditor,Auditor,RBAC_BLOCKED,Action,can_report_incident,DENIED,Role Auditor attempted forbidden action can_report_incident
+2026-12-11T14:29:24+00:00,EHS Head,EMP-0001,CREATE_INCIDENT,Incident,INC-10003,SUCCESS,"Type=Injury, Severity=FirstAid, Area=AREA-001"
+2026-12-11T14:48:26+00:00,EHS Head,EMP-0001,DUPLICATE_INCIDENT_FLAGGED,Incident,INC-10003,WARNING,Potential duplicate within 24h
+2026-12-11T14:50:45+00:00,EHS Head,EMP-0001,CREATE_INCIDENT,Incident,INC-10004,SUCCESS,"Type=Injury, Severity=FirstAid, Area=AREA-001"
+2026-12-11T14:57:50+00:00,EHS Head,EMP-0001,CREATE_INCIDENT,Incident,INC-10005,SUCCESS,"Type=Injury, Severity=FirstAid, Area=AREA-001"
+2026-12-11T15:01:42+00:00,EHS Head,EMP-0001,CREATE_INCIDENT,Incident,INC-10006,SUCCESS,"Type=Injury, Severity=FirstAid, Area=AREA-001"
+2026-12-11T15:10:23+00:00,EHS Head,EMP-0001,CREATE_INCIDENT,Incident,INC-10007,SUCCESS,"Type=Injury, Severity=FirstAid, Area=AREA-001"
+2026-12-11T15:13:22+00:00,EHS Head,EMP-0001,CREATE_INCIDENT,Incident,INC-10008,SUCCESS,"Type=Injury, Severity=FirstAid, Area=AREA-001"
+2026-12-11T15:17:33+00:00,EHS Head,EMP-0001,CREATE_INCIDENT,Incident,INC-10009,SUCCESS,"Type=Injury, Severity=FirstAid, Area=AREA-001"
+2026-12-11T15:21:44+00:00,EHS Head,EMP-0001,CREATE_INCIDENT,Incident,INC-10010,SUCCESS,"Type=Injury, Severity=FirstAid, Area=AREA-001"

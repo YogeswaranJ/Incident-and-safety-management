@@ -1,0 +1,4 @@
+shift_id,name,start_time,end_time,days,risk_factor
+SHF-1,Day Shift,06:00,14:00,Mon-Sat,1.0
+SHF-2,Swing Shift,14:00,22:00,Mon-Sat,1.25
+SHF-3,Night Shift,22:00,06:00,Mon-Sat,1.75

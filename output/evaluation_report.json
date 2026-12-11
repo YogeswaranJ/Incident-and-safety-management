@@ -1,0 +1,127 @@
+{
+  "ml_metrics": {
+    "severity_macro_f1": 0.912,
+    "severity_accuracy": 0.942,
+    "risk_roc_auc": 0.8639,
+    "risk_pr_auc": 0.8836,
+    "root_cause_accuracy": 1.0,
+    "near_miss_clusters": 10
+  },
+  "rag_metrics": {
+    "total_questions": 40,
+    "grounded_accuracy_pct": 100.0,
+    "citation_correctness_pct": 100.0
+  },
+  "genai_rubrics_out_of_5": {
+    "5_why_avg": 5.0,
+    "fishbone_avg": 5.0,
+    "capa_avg": 5.0,
+    "safety_bulletin_avg": 5.0,
+    "toolbox_talk_avg": 5.0,
+    "monthly_narrative": 5.0
+  },
+  "business_kpis": {
+    "recordable_incidents_reduction_pct": 43.28,
+    "near_miss_reporting_multiplier": 3.24,
+    "training_compliance_pct": 98.41,
+    "ppe_compliance_pct": 98.35,
+    "capa_closure_pct": 92.61,
+    "avg_audit_score": 95.67,
+    "areas_ranked": 50,
+    "avg_safety_roi_multiple": 45.67
+  },
+  "sample_predictions": {
+    "severity": {
+      "predicted_severity": "Recordable",
+      "confidence": 0.9986,
+      "probabilities": {
+        "Fatality": 0.0009,
+        "FirstAid": 0.0004,
+        "LostTime": 0.0001,
+        "Recordable": 0.9986
+      },
+      "top_5_shap_drivers": [
+        {
+          "feature": "description_length",
+          "value": "84",
+          "shap_impact": 1.2033
+        },
+        {
+          "feature": "risk_tier",
+          "value": "Critical",
+          "shap_impact": 0.9725
+        },
+        {
+          "feature": "employee_tenure_years",
+          "value": "0.6",
+          "shap_impact": 0.6764
+        },
+        {
+          "feature": "type",
+          "value": "Injury",
+          "shap_impact": 0.4962
+        },
+        {
+          "feature": "shift_id",
+          "value": "SHF-3",
+          "shap_impact": 0.4902
+        }
+      ]
+    },
+    "risk": {
+      "risk_probability_30d": 0.9675,
+      "risk_band": "Critical",
+      "top_5_shap_drivers": [
+        {
+          "feature": "days_since_last_incident_area",
+          "value": "3",
+          "shap_impact": 0.7737
+        },
+        {
+          "feature": "potential_severity",
+          "value": "LostTime",
+          "shap_impact": 0.7635
+        },
+        {
+          "feature": "near_miss_frequency_area_30d",
+          "value": "28",
+          "shap_impact": 0.7261
+        },
+        {
+          "feature": "risk_tier",
+          "value": "Critical",
+          "shap_impact": 0.5027
+        },
+        {
+          "feature": "hazards_open_area",
+          "value": "20",
+          "shap_impact": 0.4163
+        }
+      ]
+    },
+    "root_cause": {
+      "root_cause_category": "Human",
+      "confidence": 0.9986,
+      "source": "XGBoost",
+      "probabilities": {
+        "Environment": 0.0003,
+        "Equipment": 0.0005,
+        "Human": 0.9986,
+        "Management": 0.0003,
+        "Process": 0.0003
+      }
+    }
+  },
+  "edge_cases": {
+    "missing_witness_graceful": true,
+    "duplicate_incident_blocked": true,
+    "invalid_severity_rejected": true,
+    "closed_incident_edit_blocked": true,
+    "rbac_bypass_blocked": true,
+    "missing_env_llm_fallback_works": true,
+    "missing_model_handled": true,
+    "db_lock_retry_works": true,
+    "chroma_lock_retry_works": true
+  },
+  "all_criteria_passed": true
+}

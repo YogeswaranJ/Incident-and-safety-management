@@ -1,0 +1,51 @@
+area_id,site_id,site_name,building,area_name,type,risk_tier,workers_count,incident_count_12m,near_miss_count_12m,open_hazards_count,incident_rate_per_100,near_miss_reporting_rate,capa_closure_rate,training_compliance_rate,ppe_compliance_rate,risk_score,risk_rank
+AREA-001,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Stamping Press Line 1,Production,Critical,27,314,597,302,1162.96,2211.11,92.45,97.6,97.5,82.76,1
+AREA-007,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Boiler & Compressor Room 1,Maintenance,Critical,27,286,645,260,1059.26,2388.89,92.85,97.9,97.5,80.52,2
+AREA-032,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Robotic Welding Bay 3,Production,Critical,32,334,664,268,1043.75,2075.0,92.86,98.5,98.0,77.52,3
+AREA-041,SITE-02,South Chemical & Process Hub,Bldg-D Process,Electrical Substation 3,Maintenance,Critical,30,296,676,240,986.67,2253.33,93.01,98.3,98.0,76.92,4
+AREA-047,SITE-02,South Chemical & Process Hub,Bldg-D Process,Robotic Welding Bay 4,Production,Critical,40,331,602,256,827.5,1505.0,91.86,98.7,99.5,65.68,5
+AREA-027,SITE-03,West Construction & Fabrication Yard,Bldg-F Fabrication,Foundry Pouring Floor 2,Production,Critical,39,309,626,286,792.31,1605.13,91.96,98.2,97.0,65.35,6
+AREA-031,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Stamping Press Line 3,Production,Critical,41,327,604,279,797.56,1473.17,92.35,98.2,99.0,64.43,7
+AREA-004,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Loading Dock Bay 1,Loading,Critical,40,298,658,286,745.0,1645.0,91.59,99.1,98.0,64.04,8
+AREA-011,SITE-02,South Chemical & Process Hub,Bldg-D Process,Electrical Substation 1,Maintenance,Critical,44,318,603,256,722.73,1370.45,91.81,98.0,99.0,61.05,9
+AREA-017,SITE-02,South Chemical & Process Hub,Bldg-D Process,Robotic Welding Bay 2,Production,Critical,43,301,634,284,700.0,1474.42,91.58,98.1,99.0,61.01,10
+AREA-034,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Loading Dock Bay 3,Loading,Critical,45,295,599,263,655.56,1331.11,92.92,98.5,98.0,58.34,11
+AREA-002,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Robotic Welding Bay 1,Production,Critical,53,332,663,275,626.42,1250.94,92.69,98.8,98.5,56.99,12
+AREA-049,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Loading Dock Bay 4,Loading,Critical,49,303,628,279,618.37,1281.63,94.44,98.7,98.0,56.71,13
+AREA-026,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Electrical Substation 2,Maintenance,Critical,48,293,623,268,610.42,1297.92,94.53,98.8,97.0,56.63,14
+AREA-016,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Stamping Press Line 2,Production,Critical,53,329,630,277,620.75,1188.68,92.79,98.5,97.5,56.07,15
+AREA-045,SITE-03,West Construction & Fabrication Yard,Bldg-F Fabrication,Tool Crib & Maintenance Shop 3,Maintenance,High,26,206,337,140,792.31,1296.15,91.6,98.7,98.5,55.81,16
+AREA-019,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Loading Dock Bay 2,Loading,Critical,55,318,638,317,578.18,1160.0,92.12,98.6,100.0,54.53,17
+AREA-042,SITE-03,West Construction & Fabrication Yard,Bldg-G Yard,Foundry Pouring Floor 3,Production,Critical,52,294,585,295,565.38,1125.0,93.58,98.5,99.0,53.79,18
+AREA-046,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Stamping Press Line 4,Production,Critical,60,333,608,258,555.0,1013.33,93.65,98.9,99.0,52.56,19
+AREA-012,SITE-03,West Construction & Fabrication Yard,Bldg-G Yard,Foundry Pouring Floor 1,Production,Critical,61,296,623,268,485.25,1021.31,93.67,98.6,97.5,50.09,20
+AREA-033,SITE-03,West Construction & Fabrication Yard,Bldg-F Fabrication,CNC Machining Cell 3,Production,High,27,167,347,145,618.52,1285.19,91.9,98.9,99.0,49.91,21
+AREA-025,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Quality Control Lab 2,Office,High,30,165,365,153,550.0,1216.67,91.67,98.3,99.0,47.02,22
+AREA-018,SITE-03,West Construction & Fabrication Yard,Bldg-G Yard,CNC Machining Cell 2,Production,High,28,152,331,164,542.86,1182.14,90.67,98.9,99.0,46.33,23
+AREA-023,SITE-02,South Chemical & Process Hub,Bldg-D Process,Paint & Coating Booth 2,Production,High,30,162,335,136,540.0,1116.67,93.39,98.1,97.5,45.88,24
+AREA-020,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Hazardous Chemical Store 2,Storage,High,41,192,359,163,468.29,875.61,94.02,98.8,99.5,41.57,25
+AREA-030,SITE-03,West Construction & Fabrication Yard,Bldg-G Yard,Tool Crib & Maintenance Shop 2,Maintenance,High,40,192,337,150,480.0,842.5,90.4,97.9,98.5,41.28,26
+AREA-022,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Boiler & Compressor Room 2,Maintenance,High,38,170,348,137,447.37,915.79,92.51,99.1,97.5,41.23,27
+AREA-005,SITE-02,South Chemical & Process Hub,Bldg-D Process,Hazardous Chemical Store 1,Storage,High,40,168,349,135,420.0,872.5,91.89,97.9,98.0,39.65,28
+AREA-008,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Paint & Coating Booth 1,Production,High,50,193,357,146,386.0,714.0,92.72,98.4,97.0,37.31,29
+AREA-003,SITE-03,West Construction & Fabrication Yard,Bldg-F Fabrication,CNC Machining Cell 1,Production,High,48,178,348,156,370.83,725.0,94.04,98.0,98.5,36.89,30
+AREA-050,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Hazardous Chemical Store 4,Storage,High,53,179,378,147,337.74,713.21,93.65,98.4,98.0,35.61,31
+AREA-037,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Boiler & Compressor Room 3,Maintenance,High,56,191,360,125,341.07,642.86,89.68,98.0,98.5,35.41,32
+AREA-035,SITE-02,South Chemical & Process Hub,Bldg-D Process,Hazardous Chemical Store 3,Storage,High,57,193,352,153,338.6,617.54,92.27,97.9,98.5,34.94,33
+AREA-015,SITE-03,West Construction & Fabrication Yard,Bldg-F Fabrication,Tool Crib & Maintenance Shop 1,Maintenance,High,51,156,365,152,305.88,715.69,93.2,98.5,96.5,34.56,34
+AREA-048,SITE-03,West Construction & Fabrication Yard,Bldg-G Yard,CNC Machining Cell 4,Production,High,57,183,353,155,321.05,619.3,92.76,98.6,100.0,34.38,35
+AREA-038,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Paint & Coating Booth 3,Production,High,55,151,333,127,274.55,605.45,90.45,98.3,99.0,32.76,36
+AREA-036,SITE-03,West Construction & Fabrication Yard,Bldg-G Yard,Final Assembly Line 3,Production,Med,26,92,197,103,353.85,757.69,92.03,98.2,98.0,28.98,37
+AREA-039,SITE-03,West Construction & Fabrication Yard,Bldg-F Fabrication,Raw Material Warehouse 3,Storage,Med,34,110,198,85,323.53,582.35,95.04,98.1,100.0,26.66,38
+AREA-009,SITE-03,West Construction & Fabrication Yard,Bldg-F Fabrication,Raw Material Warehouse 1,Storage,Med,31,94,172,79,303.23,554.84,89.52,97.9,98.5,25.79,39
+AREA-021,SITE-03,West Construction & Fabrication Yard,Bldg-F Fabrication,Final Assembly Line 2,Production,Med,43,98,198,78,227.91,460.47,93.91,98.4,98.5,22.75,40
+AREA-043,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Packaging & Palletizing 3,Loading,Med,50,103,203,92,206.0,406.0,93.5,98.3,98.5,21.17,41
+AREA-006,SITE-03,West Construction & Fabrication Yard,Bldg-G Yard,Final Assembly Line 1,Production,Med,56,119,188,85,212.5,335.71,93.25,98.6,97.0,20.98,42
+AREA-010,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Quality Control Lab 1,Office,Low,16,50,96,38,312.5,600.0,90.4,98.4,97.5,20.96,43
+AREA-028,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Packaging & Palletizing 2,Loading,Med,55,101,190,77,183.64,345.45,90.91,98.8,99.5,20.23,44
+AREA-013,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Packaging & Palletizing 1,Loading,Med,51,90,191,82,176.47,374.51,92.66,98.6,97.0,20.06,45
+AREA-024,SITE-03,West Construction & Fabrication Yard,Bldg-G Yard,Raw Material Warehouse 2,Storage,Med,59,84,185,76,142.37,313.56,97.66,98.7,99.0,18.27,46
+AREA-044,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Central Engineering Office 3,Office,Low,22,36,97,28,163.64,440.91,90.22,97.8,99.0,14.23,47
+AREA-029,SITE-02,South Chemical & Process Hub,Bldg-D Process,Central Engineering Office 2,Office,Low,25,39,74,45,156.0,296.0,92.86,98.2,99.0,13.27,48
+AREA-040,SITE-01,North Manufacturing Plant,Bldg-A Stamping,Quality Control Lab 3,Office,Low,27,41,77,34,151.85,285.19,93.68,98.4,98.0,12.64,49
+AREA-014,SITE-02,South Chemical & Process Hub,Bldg-E Utilities,Central Engineering Office 1,Office,Low,30,39,74,39,130.0,246.67,94.23,98.7,98.5,11.98,50
